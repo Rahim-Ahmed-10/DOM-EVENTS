@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More Events</title>
+</head>
+
+<body>
+    <button id="btn-mouse">Micky mouse minnie</button><br><br>
+    <input id="user-name" type="text" placeholder="Your Name"><br><br>
+    <input id="user-email" type="text" placeholder="Your Email">
+    <script>
+        // document.getElementById('btn-mouse')
+        // .addEventListener('mouseout',function(){
+        //     console.log('rahim')
+        // })   
+        // document.getElementById('btn-mouse')
+        // .addEventListener('mousemove',function(){
+        //     console.log('rahim')
+        // })   
+        // document.getElementById('btn-mouse')
+        // .addEventListener('mouseenter',function(){
+        //     console.log('rahim')
+        // }) 
+
+
+    //    document.getElementById('user-name')
+    //    .addEventListener('focus',function(){
+    //     console.log('your name')
+    //    })
+    //    document.getElementById('user-email')
+    //    .addEventListener('focus',function(){
+    //     console.log('your email')
+    //    })
+    //    document.getElementById('user-name')
+    //    .addEventListener('blur',function(){
+    //     console.log('No type for name')
+    //    })
+    //    document.getElementById('user-email')
+    //    .addEventListener('blur',function(){
+    //     console.log('No type for email')
+    //    })
+
+    // document.getElementById('user-email')
+    //     .addEventListener('keydown',function(event){
+    //      console.log('No type for email',event.target.vlue)
+    //     })
+    document.getElementById('user-email')
+        .addEventListener('keyup',function(event){
+         console.log('typing',event.target.value)
+        })
+    </script>
+</body>
+
+</html>

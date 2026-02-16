@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom-Style</title>
+    <style>
+        h1{
+            color:red;
+        }
+    #food-title{
+        color: green;
+    }   
+    </style>
+</head>
+<body>
+    <section class="name">
+        <h1>This is my header no banner</h1>
+
+        <h1>Welcome to my 
+        <ul>
+            DOM</h1>
+            <li>Rahim</li>
+            <li>Riyad</li>
+            <li>Najrul</li>
+            <li id="band">Joy</li>
+        </ul>
+    </section>
+    <section class="foods">
+        <h1 id="food-title">Foods I Love</h1 >
+    <ul>
+        <li>Rice</li>
+        <li class="foreign">Potato</li>
+        <li class="foreign">Lentils</li>
+        <li class="foreign">Pizza</li>
+    </ul>
+    </section>
+    <script>
+        // get by id
+        const foodTitleH1 = document.getElementById('food-title');
+        console.log(foodTitleH1.innerText);
+        foodTitleH1.innerText = 'Food I Love to eat';
+
+        const bandElement = document.getElementById('band');
+        bandElement.innerText = 'Jubayer';
+
+        // Get elements by class name
+
+        const foreinElments = document.getElementsByClassName('foreign');
+        console.log(foreinElments);
+
+        for(const element of foreinElments){
+            console.log(element.innerText);
+        }
+
+    </script>
+</body>
+</html>

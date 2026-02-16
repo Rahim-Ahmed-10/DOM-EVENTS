@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom-1</title>
+    <style>
+        .friends .Wevsite{
+           font-weight: 700; 
+        }
+    </style>          
+</head>
+<body>
+    <section class="friends">
+           <h1>My Friends</h1>
+    <ul id="best-fnd">
+        <li><span>Riyad</span></li>
+        <li>Najrul</li>
+        <li>Juel</li>
+        <li>Masud</li>
+    </ul>
+    </section>
+
+   <section class="Wevsite">
+     <h1>My Wevsite</h1>
+    <ul>
+        <li>Facebook</li>
+        <li>Youtube</li>
+        <li>Tiktok</li>
+        <li>Google</li>
+    </ul>
+   </section>
+   <script>
+    // Query Selection all
+    const spanElements = document.querySelectorAll('#best-fnd li span');
+
+    for(const span of spanElements){
+        console.log(span.innerText);
+    }
+   </script>
+</body>
+</html>
